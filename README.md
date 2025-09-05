@@ -1,4 +1,4 @@
-## Vertical Flight Society Student Design Competition
+## Vertical Flight Society Student Design Competition Sponsored by Airbus
 Pioneering Hydrogen-Electric VTOL
 
 - Led a 12-member multidisciplinary team, collaborating with students from IIT Kanpur & IIT Gandhinagar, to conceptualize the design of a hydrogen-powered electric VTOL aircraft carrying a payload of 185 kg (Passenger+Pilot+Bags).
